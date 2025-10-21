@@ -1,9 +1,9 @@
-import express from "express";
-import cors from "cors";
-import dotenv from "dotenv";
-import { PrismaClient } from "@prisma/client";
-import productRoutes from "./routes/products.js";
-import cartRoutes from "./routes/cart.js";
+const express = require("express");
+const cors = require("cors");
+const dotenv = require("dotenv");
+const { PrismaClient } = require("@prisma/client");
+const productRoutes = require("./routes/products");
+const cartRoutes = require("./routes/cart");
 
 dotenv.config();
 const app = express();
